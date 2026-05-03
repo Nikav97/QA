@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Vector DB (VERY IMPORTANT - do NOT upload embeddings)
+vector_store/
+
+# OS files
+.DS_Store
+Thumbs.db
